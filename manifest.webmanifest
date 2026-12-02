@@ -1,0 +1,29 @@
+{
+ "name": "Home Electrical Warning Signs Record - Free Taster",
+ "short_name": "Electrical Check",
+ "id": "/el3647SC/",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F7FAFD",
+ "theme_color": "#16243F",
+ "description": "8 real checks for electrical warning signs, for home buyers or home owners. Look and listen only. Free, 5 minutes, no signup - from The Snag Tag.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

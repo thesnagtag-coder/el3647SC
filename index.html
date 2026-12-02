@@ -3,7 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-<title>Hands Off, Eyes On Taster - Electrical Warning Signs Record | Beneath the Surface by The Snag Tag</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#16243F">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Electrical Check">
+<title>Home Electrical Warning Signs Record - Free Taster | Beneath the Surface by The Snag Tag</title>
 <meta name="description" content="8 real checks for electrical warning signs, for home buyers or home owners. Look and listen only. Free, 5 minutes, no signup - from The Snag Tag.">
 <style>
 :root{
@@ -186,7 +193,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
     <span class="topbar-logo"><svg viewBox="0 0 24 24" fill="none" stroke="#B9A6F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M12.8 11l-2.6 4h3.6l-2.6 4"/></svg></span>
     <div>
       <div class="topbar-name">Beneath the <span>Surface</span></div>
-      <div class="topbar-sub">by The Snag Tag &middot; Hands Off, Eyes On Taster</div>
+      <div class="topbar-sub">by The Snag Tag &middot; Home Electrical Warning Signs Record Taster</div>
     </div>
   </div>
   <div class="topbar-tools">
@@ -205,7 +212,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
     <div class="hook">
       <span class="hook-badge">⚡ For home buyers and home owners</span>
       <h1>Spot the electrical signs <em>most people walk past.</em></h1>
-      <p class="lede">Real points, pulled from Hands Off, Eyes On, the Full Edition by The Snag Tag. Look and listen only: nothing to open, test inside or repair. No signup, no scare tactics.</p>
+      <p class="lede">Real points, pulled from Home Electrical Warning Signs Record, the Full Edition by The Snag Tag. Look and listen only: nothing to open, test inside or repair. No signup, no scare tactics.</p>
       <div class="hook-facts">
         <div class="hook-fact"><div class="n">8</div><div class="t">real checks</div></div>
         <div class="hook-fact"><div class="n">~5</div><div class="t">minutes</div></div>
@@ -249,7 +256,7 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
 
   <section class="screen" id="screen-result">
     <div class="result-head">
-      <div class="kicker">Your Hands Off, Eyes On Taster</div>
+      <div class="kicker">Your Home Electrical Warning Signs Record Taster</div>
       <h1 id="resultHeadline">Here's what you found</h1>
     </div>
 
@@ -281,8 +288,10 @@ body[data-mode="dark"] .hook-badge{color:#8CB4E6}
         <h4>Today's check opened part of the picture. Here's what's still closed:</h4>
         <ul id="bridgeStillList"></ul>
       </div>
-      <a class="btn btn-primary" id="proBtn" href="#" target="_blank" rel="noopener">Open Hands Off, Eyes On - Full Edition &rarr;</a>
+      <a class="btn btn-primary" id="proBtn" href="#" target="_blank" rel="noopener">Open Home Electrical Warning Signs Record - Full Edition &rarr;</a>
       <div class="note">One-time purchase. Works offline, on any device, no subscription.</div>
+      <a class="btn btn-ghost" id="mapsBtn" href="https://snagtag.gumroad.com/l/snag-maps" target="_blank" rel="noopener" style="margin-top:12px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff">Want every hidden spot in one app? See Snag Maps &rarr;</a>
+      <div class="note">Snag Maps: all 12 Beneath the Surface topics as tappable house maps, in one app.</div>
       <button class="btn btn-ghost" id="saveResultsBtn" type="button" style="margin-top:12px;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff">Not ready yet? Save my results instead &rarr;</button>
       <div class="note">Downloads a copy of exactly what you found today, free, no email needed. Nothing here disappears, but nothing reminds you either, so keep it somewhere you'll see it.</div>
     </div>
@@ -318,7 +327,7 @@ const PRODUCTS = {
         "how": "Walk each room and look at outlets and switches, especially behind furniture and in the kitchen. Photograph any discolouration from a safe distance. Do not touch a scorched outlet. Record it and raise it with the seller.",
         "standard": "NFPA: contact a qualified electrician for discoloured or warm wall outlets. Electrical Safety First: blackness or scorch marks around a socket or plug is a danger sign.",
         "tip": "Use your phone torch at an angle. Faint brown marks above the socket holes show up much better in side-light.",
-        "src": "Source: Beneath the Surface - Electrical, Master Check (Discolouration or scorch marks) · NFPA Electrical Safety tip sheet · Electrical Safety First"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Trail Point (Discolouration or scorch marks) · NFPA Electrical Safety tip sheet · Electrical Safety First"
       },
       {
         "zone": "Outlets & Switches",
@@ -331,7 +340,7 @@ const PRODUCTS = {
         "how": "On your next visit, note exactly where any smell is strongest and what was switched on. Do not investigate further yourself. Ask the seller whether an electrician has looked at it.",
         "standard": "NFPA: contact a qualified electrician if you notice burning or rubbery odours from appliances. Electrical Safety First: a smell of hot plastic or burning near an appliance or socket is a danger sign.",
         "tip": "Stand still for 10 seconds in each room with your eyes closed. You notice smells far more that way.",
-        "src": "Source: Beneath the Surface - Electrical, Master Check (Burning smell) · NFPA Electrical Safety tip sheet · Electrical Safety First"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Trail Point (Burning smell) · NFPA Electrical Safety tip sheet · Electrical Safety First"
       },
       {
         "zone": "Lighting",
@@ -344,7 +353,7 @@ const PRODUCTS = {
         "how": "Ask the owner to switch on a kettle or other large appliance while you watch the lights in the same room. Note which lights flicker and what was switched on.",
         "standard": "NFPA and ESFi: flickering or dimming lights are a reason to contact a qualified electrician.",
         "tip": "Test the kitchen first. That's where large appliances and lights usually share a space.",
-        "src": "Source: Beneath the Surface - Electrical, Master Check (Flickering lights) · NFPA Electrical Safety tip sheet · ESFi Home Safety"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Trail Point (Flickering lights) · NFPA Electrical Safety tip sheet · ESFi Home Safety"
       },
       {
         "zone": "Leads & Adaptors",
@@ -357,7 +366,7 @@ const PRODUCTS = {
         "how": "Look behind TVs, desks and beds. Note rooms that rely on chained leads, and factor in the cost of extra outlets by a qualified electrician.",
         "standard": "Electrical Safety First: don't plug an extension lead into another extension lead. Only one socket extension device per socket.",
         "tip": "Count the outlets in the rooms you'd use most. It tells you early whether you'll need an electrician after moving in.",
-        "src": "Source: Beneath the Surface - Electrical, Master Check (Daisy-chained leads) · Electrical Safety First"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Trail Point (Daisy-chained leads) · Electrical Safety First"
       },
       {
         "zone": "The Panel",
@@ -370,7 +379,7 @@ const PRODUCTS = {
         "how": "Ask where the consumer unit or panel is. Look at the outside only: cracks, burn marks, discolouration, missing covers, water nearby. Photograph it. Never open the cover.",
         "standard": "Electrical Safety First: for all consumer units, especially older ones, look for signs of physical damage, thermal damage or discolouration.",
         "tip": "Photograph the circuit labels too. Clear, complete labels often suggest the electrics have been looked after.",
-        "src": "Source: Beneath the Surface - Electrical, Master Check (Consumer unit exterior) · Electrical Safety First, RCDs Explained"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Trail Point (Consumer unit exterior) · Electrical Safety First, RCDs Explained"
       },
       {
         "zone": "The Panel",
@@ -383,7 +392,7 @@ const PRODUCTS = {
         "how": "Look for a Test or T button on the consumer unit or panel, and on bathroom and kitchen outlets. Do not press it at a viewing without permission, as it can cut power to fridges and alarms. Ask when they were last tested.",
         "standard": "Electrical Safety First: look for the Test or T button to check whether your consumer unit has an RCD. NFPA: use GFCIs to reduce the risk of shock.",
         "tip": "Ask the owner to show you where they are. It's a quick, friendly question that tells you a lot.",
-        "src": "Source: Beneath the Surface - Electrical, Master Check (Protective devices present) · Electrical Safety First · NFPA Electrical Safety tip sheet"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Trail Point (Protective devices present) · Electrical Safety First · NFPA Electrical Safety tip sheet"
       },
       {
         "zone": "Water & Electrics",
@@ -395,8 +404,8 @@ const PRODUCTS = {
         "why": "Electrical circuits and equipment that have got wet need inspecting by a qualified electrician before they are used.",
         "how": "Look at light fittings below bathrooms, outlets near sinks and anything near a water stain. Do not touch. Photograph it and ask the seller about the leak and whether an electrician inspected afterwards.",
         "standard": "US CDC: do not turn power back on until wet electrical equipment has been inspected by a qualified electrician.",
-        "tip": "If you're also using Behind the Wardrobe, log the stain there too. The same stain can matter twice.",
-        "src": "Source: Beneath the Surface - Electrical, Master Check (Electrics near water) · US CDC Electrical Hazards"
+        "tip": "If you're also using Damp & Mold Home Investigation Record, log the stain there too. The same stain can matter twice.",
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Trail Point (Electrics near water) · US CDC Electrical Hazards"
       },
       {
         "zone": "Ask Before You Buy",
@@ -409,7 +418,7 @@ const PRODUCTS = {
         "how": "Ask the seller or agent when the electrics were last inspected, by whom, and for a copy of the report. UK: ask if the electrics have been fully checked in the past ten years and for the EICR. Other countries: ask what your local rules require.",
         "standard": "Electrical Safety First (UK): ask if the electrics have been fully checked in the past ten years and for a copy of the Electrical Installation Condition Report (EICR). Rules differ by country.",
         "tip": "Ask by email after the viewing, so you have the answer in writing.",
-        "src": "Source: Beneath the Surface - Electrical, Master Check (Inspection history) · Electrical Safety First, RCDs Explained"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Trail Point (Inspection history) · Electrical Safety First, RCDs Explained"
       }
     ]
   },
@@ -430,7 +439,7 @@ const PRODUCTS = {
         "how": "Use only one heat-producing appliance per outlet at a time, and plug major appliances directly into a wall outlet, not an extension lead.",
         "standard": "NFPA and ESFi: only use one heat-producing appliance plugged into a receptacle outlet at a time.",
         "tip": "Give the heater its own wall outlet in winter, and label it so nobody plugs the kettle in next to it.",
-        "src": "Source: Beneath the Surface - Electrical, Safe steps · NFPA Electrical Safety tip sheet · ESFi Home Safety"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Safe steps · NFPA Electrical Safety tip sheet · ESFi Home Safety"
       },
       {
         "zone": "Leads & Adaptors",
@@ -443,7 +452,7 @@ const PRODUCTS = {
         "how": "Unplug the chain. Use one extension device per socket, and add up what's plugged in against the rating on the lead's label.",
         "standard": "Electrical Safety First: don't plug an extension lead into another extension lead. Only one socket extension device per socket.",
         "tip": "Check behind the TV and the desk first. That's where chains grow quietly.",
-        "src": "Source: Beneath the Surface - Electrical, Master Check (Daisy-chained leads) · Electrical Safety First"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Trail Point (Daisy-chained leads) · Electrical Safety First"
       },
       {
         "zone": "Leads & Adaptors",
@@ -456,7 +465,7 @@ const PRODUCTS = {
         "how": "Re-route cords so they are in the open and not across walkways. If a cord has been under a rug, check it for damage and replace it if damaged.",
         "standard": "US CPSC: do not run extension cords under carpets, through doorways or under furniture.",
         "tip": "Lift every rug once. It takes two minutes and you'll know for sure.",
-        "src": "Source: Beneath the Surface - Electrical, Master Check (Cords under rugs) · US CPSC Extension Cords"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Trail Point (Cords under rugs) · US CPSC Extension Cords"
       },
       {
         "zone": "Protective Devices",
@@ -469,7 +478,7 @@ const PRODUCTS = {
         "how": "Press Test: power to the protected area should switch off. Then reset. Warn the household first (fridges, alarms, computers). If it does not trip or does not reset, call a qualified electrician.",
         "standard": "NFPA: test AFCIs and GFCIs once a month according to the manufacturer's recommendations. Electrical Safety First: if the test button doesn't work, get a registered electrician to investigate.",
         "tip": "Put a monthly reminder on your phone, on the same day you pay a regular bill.",
-        "src": "Source: Beneath the Surface - Electrical, Test Log · NFPA Electrical Safety tip sheet · ESFi Home Safety · Electrical Safety First"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Test Log · NFPA Electrical Safety tip sheet · ESFi Home Safety · Electrical Safety First"
       },
       {
         "zone": "Everyday Habits",
@@ -482,7 +491,7 @@ const PRODUCTS = {
         "how": "Plug major appliances directly into a wall outlet. If there aren't enough outlets, ask a qualified electrician to add more.",
         "standard": "NFPA and ESFi: plug major appliances directly into a wall outlet. Never use extension cords for major appliances.",
         "tip": "Look behind the fridge and washing machine. They're the ones most often forgotten on an adaptor.",
-        "src": "Source: Beneath the Surface - Electrical, Master Check (Major appliances on leads) · NFPA Electrical Safety tip sheet · ESFi Home Safety"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Trail Point (Major appliances on leads) · NFPA Electrical Safety tip sheet · ESFi Home Safety"
       },
       {
         "zone": "Leads & Adaptors",
@@ -495,7 +504,7 @@ const PRODUCTS = {
         "how": "Always unwind the reel fully before use. Check the rating label. UK: many cable reels are rated 10 A or less, and as low as 3-4 A when wound (Electrical Safety First).",
         "standard": "Electrical Safety First: running a cable reel wound can cause it to overheat and catch fire. Make sure reels are fully unwound.",
         "tip": "Lay the cable out in loose loops on the ground. It's safer than leaving it on the drum.",
-        "src": "Source: Beneath the Surface - Electrical, Master Check (Cable reels) · Electrical Safety First"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Trail Point (Cable reels) · Electrical Safety First"
       },
       {
         "zone": "Cords & Plugs",
@@ -508,7 +517,7 @@ const PRODUCTS = {
         "how": "Unplug damaged cords and stop using them. Replace damaged extension cords. For appliance cables, use a qualified repairer or replace the appliance.",
         "standard": "Electrical Safety First: damaged or frayed cables and coloured wire showing are danger signs. US CPSC: replace damaged extension cords.",
         "tip": "Check phone chargers and bedside lamps too. They get bent and pulled more than anything else.",
-        "src": "Source: Beneath the Surface - Electrical, Master Check (Damaged cables) · Electrical Safety First · US CPSC Extension Cords"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Trail Point (Damaged cables) · Electrical Safety First · US CPSC Extension Cords"
       },
       {
         "zone": "Warning Signs",
@@ -521,19 +530,19 @@ const PRODUCTS = {
         "how": "Stop using the item. If it is a plug-in appliance and safe to do so, unplug it. For fixed outlets, switches or fittings, do not touch: contact a qualified electrician or your landlord. If you see smoke or fire, get out and call your local emergency number.",
         "standard": "NFPA: contact a qualified electrician or landlord for tingling from appliances, sparks from outlets, or burning or rubbery odours.",
         "tip": "Write down what happened, where and when, straight away. It helps the electrician find it faster.",
-        "src": "Source: Beneath the Surface - Electrical, Master Checks (Tingles, Sparks, Burning smell) · NFPA Electrical Safety tip sheet"
+        "src": "Source: Home Electrical Warning Signs Record (Full Edition), Master Checks (Tingles, Sparks, Burning smell) · NFPA Electrical Safety tip sheet"
       }
     ]
   }
 };
 const BRIDGE_STILL = {
   "buyer": [
-    "<strong>The full 16-area Room Sweep</strong>: wet rooms, behind appliances, outdoor outlets, garage, roof space and more.",
-    "<strong>22 Master Checks</strong>, a Evidence File with 3-photo evidence, questions for the seller and a printable record."
+    "<strong>All 16 Hiding Places</strong>: wet rooms, behind appliances, outdoor outlets, garage, roof space and more.",
+    "<strong>22 Trail Points</strong>, a Evidence File with 3-photo evidence, questions for the seller and a printable record."
   ],
   "owner": [
     "<strong>An extension lead load calculator</strong> (230 V or 120 V) and a test log for RCD, GFCI and AFCI devices.",
-    "<strong>22 Master Checks, a 16-area Room Sweep</strong>, 3-photo evidence, 14 cited safe steps and a printable record."
+    "<strong>22 Trail Points, 16 Hiding Places</strong>, 3-photo evidence, 14 cited safe steps and a printable record."
   ]
 };
 const BEHAVIOUR_FIRST = {
@@ -690,7 +699,7 @@ document.getElementById('saveResultsBtn').addEventListener('click', ()=>{
   const dateStr = new Date().toLocaleDateString(undefined, {year:'numeric',month:'long',day:'numeric'});
   const rowsFlag = flagItems.map(c=>'<div class="row flag"><strong>'+escHtml(c.title.replace(/\?$/,''))+'</strong><span>'+escHtml(c.how)+'</span><em>'+escHtml(c.src)+'</em></div>').join('') || '<p style="color:#6B7A93">Nothing flagged - every check today was already sorted.</p>';
   const rowsSafe = safeItems.map(c=>'<div class="row safe"><strong>'+escHtml(c.title.replace(/\?$/,''))+'</strong><span>'+escHtml(c.tip)+'</span></div>').join('') || '<p style="color:#6B7A93">Nothing marked sorted yet.</p>';
-  const html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Hands Off, Eyes On Taster - '+dateStr+'</title>'
+  const html = '<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Home Electrical Warning Signs Record Taster - '+dateStr+'</title>'
     + '<style>body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;background:#F7FAFD;color:#16243F;max-width:640px;margin:0 auto;padding:32px 20px;line-height:1.6}'
     + 'h1{font-size:1.5rem;margin:0 0 4px}p.sub{color:#6B7A93;margin:0 0 26px;font-size:14px}'
     + 'h2{font-size:1rem;text-transform:uppercase;letter-spacing:.06em;color:#6B7A93;margin:26px 0 10px}'
@@ -699,10 +708,10 @@ document.getElementById('saveResultsBtn').addEventListener('click', ()=>{
     + '.row strong{display:block;font-size:14.5px;margin-bottom:3px}.row span{font-size:13.5px;color:#44546F;display:block}.row em{font-size:12px;color:#6B7A93;display:block;margin-top:4px}'
     + '.cta{display:inline-block;margin-top:22px;background:linear-gradient(135deg,'+p.accent+','+p.accentDark+');color:#fff;font-weight:700;padding:13px 20px;border-radius:10px;text-decoration:none}'
     + 'footer{margin-top:30px;padding-top:16px;border-top:1px solid #C9D6E8;font-size:11.5px;color:#6B7A93}</style></head><body>'
-    + '<h1>My Hands Off, Eyes On Taster: ' + p.label + '</h1><p class="sub">Saved '+dateStr+' &middot; Beneath the Surface by The Snag Tag</p>'
+    + '<h1>My Home Electrical Warning Signs Record Taster: ' + p.label + '</h1><p class="sub">Saved '+dateStr+' &middot; Beneath the Surface by The Snag Tag</p>'
     + '<h2>Check today</h2>' + rowsFlag
     + '<h2>Already sorted</h2>' + rowsSafe
-    + '<a class="cta" href="'+GUMROAD_URL+'" target="_blank" rel="noopener">Get the complete Electrical Warning Signs tool &rarr;</a>'
+    + '<a class="cta" href="'+GUMROAD_URL+'" target="_blank" rel="noopener">Get Home Electrical Warning Signs Record, the Full Edition &rarr;</a>'
     + '<footer>Educational general guidance from The Snag Tag, a NEBOSH &amp; OSHA trained HSE professional. Not an electrical inspection. Saved locally to your device; nothing was sent anywhere.</footer>'
     + '</body></html>';
   const blob = new Blob([html], {type:'text/html'});
@@ -770,15 +779,15 @@ function renderResult(){
   document.getElementById('qwBody').textContent = qw.how;
 
   const bridgeBody = flagCount === 0
-    ? 'You\'re sorted on all ' + total + ' of today\'s checks. Hands Off, Eyes On, the Full Edition, goes much further: a room-by-room sweep, an Evidence File with photo evidence, a lead load calculator and a printable record for your electrician, landlord or seller.'
-    : 'Today\'s check found ' + flagCount + ' of the most commonly missed electrical warning signs. Hands Off, Eyes On, the Full Edition, helps you record each one properly, with photo evidence and a printable record, so a qualified electrician knows exactly what to look at.';
+    ? 'You\'re sorted on all ' + total + ' of today\'s checks. Home Electrical Warning Signs Record, the Full Edition, goes much further: 16 Hiding Places, an Evidence File with photo evidence, a lead load calculator and a printable record for your electrician, landlord or seller.'
+    : 'Today\'s check found ' + flagCount + ' of the most commonly missed electrical warning signs. Home Electrical Warning Signs Record, the Full Edition, helps you record each one properly, with photo evidence and a printable record, so a qualified electrician knows exactly what to look at.';
   document.getElementById('bridgeBody').textContent = bridgeBody;
 
   const stillItems = BRIDGE_STILL[state.product] || [];
   document.getElementById('bridgeStillList').innerHTML = stillItems.map(li=>'<li>'+li+'</li>').join('');
 
   document.getElementById('proBtn').href = GUMROAD_URL;
-  document.getElementById('proBtn').textContent = 'Open Hands Off, Eyes On - Full Edition →';
+  document.getElementById('proBtn').textContent = 'Open Home Electrical Warning Signs Record - Full Edition →';
 }
 
 function applyMode(m){
@@ -805,5 +814,6 @@ if(state.started && state.product && state.idx < CHECKS.length && !(state.answer
   show('screen-choose');
 }
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});}</script>
 </body>
 </html>
